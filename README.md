@@ -73,11 +73,11 @@ The quote token and the price feed on the testnet are mocks, used on the testnet
 
 The names without `testnet` are reserved for mainnet.
 
-## Engineering (2026-11-26)
+## Engineering (2026-12-02)
 | Area | State |
 | --- | --- |
-| Contracts | 227 tests passing on the deployed set (CI, 2026-11-23): unit, fuzz and invariants (solvency, agent budgets); static analysis triaged with no high-severity finding; tests on a fork against real Robinhood Chain assets |
-| SDK | a weekly differential run compares the SDK's maths with the contracts: 0 differences (2026-11-22) |
+| Contracts | 227 tests passing on the deployed set (CI, 2026-11-25): unit, fuzz and invariants (solvency, agent budgets); 331 on the mainnet-hardening branch, including 41 invariant tests; static analysis triaged with no high-severity finding; tests on a fork against real Robinhood Chain assets |
+| SDK | 814 tests; a weekly differential run compares the SDK's maths with the contracts: 2,323 comparisons, 0 differences (2026-11-29) |
 | Indexer and keeper | Weekly soak with chain reorganisations, deferred settlements and a simulated issuer burn; the end state equals fresh chain reads |
 | App | Browser end-to-end tests on recorded data and, weekly, the full demo flow on a fork of the testnet; accessibility checks on every page |
 | Process | Small reviewed pull requests, CI on every repository, written product and design decisions |
