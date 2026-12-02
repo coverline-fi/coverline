@@ -11,13 +11,15 @@ the worst case, before you sign.
 > **Coverline has no token, no presale and no airdrop.** These are the only official links: https://coverlinefi.xyz ·
 > https://testnet.coverlinefi.xyz · https://github.com/coverline-fi/coverline. Anyone offering a Coverline token is not us.
 
-![Pro trading screen](assets/pro-trade.png)
+![Trade: the strike map, the order book and the ticket](assets/trade-v1.png)
 
-| Simple view: "Earn on my tokens" | The same ticket on a phone |
+| Simple: "What do you want to do with TSLA?" | Trade on a phone |
 | --- | --- |
-| ![Simple view](assets/simple-earn.png) | <img src="assets/phone-ticket.png" width="300" alt="Order ticket on a phone"> |
+| ![Simple view](assets/simple-v1.png) | <img src="assets/phone-trade-v1.png" width="300" alt="Trade on a phone"> |
 
-*Screenshots are from the automated browser tests on a local test chain with sample data.*
+*Screenshots from the live testnet app (https://testnet.coverlinefi.xyz), 2 Dec 2026. The TSLA price is a test price
+on a mock feed; values marked "model" are Black–Scholes estimates, not quotes. The testnet order book is seeded by a
+team-run market maker with test keys; there are no external users yet.*
 
 ## What it does
 - **Covered calls and cash-secured puts, 100% escrowed.** No margin, no liquidations. Lots, partial fills, bids and
@@ -31,6 +33,8 @@ the worst case, before you sign.
   budgets and an expiry. The contract enforces it; funds never go to the agent.
 - **An MCP endpoint for AI clients (live on the testnet).** It returns unsigned transactions with the full preview. It
   holds no keys and never sends.
+- **Request a price (live on the testnet).** A request is a real bid on chain at the price you name; writers answer
+  with offers on chain. Nothing is off chain, and no price is promised for a time.
 - **Honest about issuer controls.** Stock Tokens are tokenized debt securities whose issuer can pause, block or burn
   tokens. If escrowed tokens are burned, payouts are pro rata; the app says so wherever it shows a worst case.
 
@@ -42,7 +46,7 @@ the worst case, before you sign.
 | Contracts (Solidity, Foundry) | `OptionsMarketV2` (escrow, order book, settlement), `AgentModule` (agent permissions), oracle adapter, fee splitter, read lens |
 | SDK (TypeScript) | Typed reads and writes, simulate-before-sign previews, trading calendar, indexer client |
 | Indexer and keeper | Reorg-safe indexer with a read-only HTTP API; a keeper that settles and pushes payouts |
-| App | Pro and Simple views, Portfolio, Activity, Agents, Settings; desktop and phone |
+| App | Trade (strike map, order book, ticket), Simple, Portfolio, Request a price, Agents, Testnet tools; desktop and phone |
 | UI package | Accessible components (WCAG 2.2 AA checks in CI) |
 | MCP server | Lets AI clients read the market and prepare **unsigned** transactions with the full preview. It holds no keys and never sends |
 
@@ -62,6 +66,7 @@ The quote token and the price feed on the testnet are mocks, used on the testnet
 
 **Public testnet demo:**
 - Site: https://coverlinefi.xyz
+- Docs: https://coverlinefi.xyz/docs (also as Markdown: https://coverlinefi.xyz/llms.txt)
 - App: https://testnet.coverlinefi.xyz
 - Indexer API: https://testnet-api.coverlinefi.xyz
 - MCP endpoint: https://testnet-mcp.coverlinefi.xyz/mcp
