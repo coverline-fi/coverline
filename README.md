@@ -63,7 +63,7 @@ The quote token and the price feed on the testnet are mocks, used on the testnet
 **Public testnet demo:**
 - Site: https://coverlinefi.xyz
 - App: https://testnet.coverlinefi.xyz
-- Indexer API: https://testnet-api.coverlinefi.xyz
+- Indexer API: https://testnet-api.coverlinefi.xyz/health (read-only HTTP API; the root has no page)
 - MCP endpoint: https://testnet-mcp.coverlinefi.xyz/mcp
 
 The names without `testnet` are reserved for mainnet.
