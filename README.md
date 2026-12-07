@@ -9,7 +9,8 @@ the worst case, before you sign.
 > repositories are private; reviewers can get read access on request.
 
 > **Coverline has no token, no presale and no airdrop.** These are the only official links: https://coverlinefi.xyz ·
-> https://testnet.coverlinefi.xyz · https://github.com/coverline-fi/coverline. Anyone offering a Coverline token is not us.
+> https://testnet.coverlinefi.xyz · https://github.com/coverline-fi/coverline · https://x.com/Coverlinefi_. Anyone offering a
+> Coverline token is not us.
 
 ![Trade: the strike map, the order book and the ticket](assets/trade-v1.png)
 
